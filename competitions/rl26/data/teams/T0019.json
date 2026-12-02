@@ -1,0 +1,101 @@
+{
+ "generated_at": "2026-12-02 09:00:00 UTC",
+ "team_id": "T0019",
+ "submissions": [
+  {
+   "submission_id": 128,
+   "submitted_at": "2026-12-02T08:26:13",
+   "eval_status": "done",
+   "eval_started_at": "2026-12-02T08:26:24.434707",
+   "eval_finished_at": "2026-12-02T08:26:34.069046",
+   "eval_result": {
+    "team_id": "T0019",
+    "team_name": "조재원(2022***72)",
+    "submission_time": "2026-12-02 08:26:13",
+    "eval_time": "2026-12-02 17:26:23",
+    "test_results": {
+     "P1": {
+      "prob_name": "P1",
+      "obj": 3981.4700000000007,
+      "time": 1.2243492603302002,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P2": {
+      "prob_name": "P2",
+      "obj": 2725.649999999999,
+      "time": 0.34770750999450684,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P3": {
+      "prob_name": "P3",
+      "obj": 3806.18,
+      "time": 0.9442780017852783,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P4": {
+      "prob_name": "P4",
+      "obj": 1359.98,
+      "time": 0.14893698692321777,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P5": {
+      "prob_name": "P5",
+      "obj": 1398.09,
+      "time": 0.14814472198486328,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P6": {
+      "prob_name": "P6",
+      "obj": 3480.06,
+      "time": 0.5399446487426758,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P7": {
+      "prob_name": "P7",
+      "obj": 4050.14,
+      "time": 1.7004404067993164,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P8": {
+      "prob_name": "P8",
+      "obj": 1357.5,
+      "time": 0.08591175079345703,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P9": {
+      "prob_name": "P9",
+      "obj": 3311.44,
+      "time": 0.54073166847229,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P10": {
+      "prob_name": "P10",
+      "obj": 2561.48,
+      "time": 0.4600963592529297,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     }
+    }
+   }
+  }
+ ]
+}
