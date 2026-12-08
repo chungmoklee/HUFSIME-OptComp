@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07 20:00:00 UTC",
+ "generated_at": "2026-12-08 08:00:00 UTC",
  "team_id": "T0032",
  "submissions": [
   {
@@ -2085,6 +2085,101 @@
       "prob_name": "P10",
       "obj": 2335.6800000000003,
       "time": 8.556742429733276,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     }
+    }
+   }
+  },
+  {
+   "submission_id": 240,
+   "submitted_at": "2026-12-08T07:20:00",
+   "eval_status": "done",
+   "eval_started_at": "2026-12-08T07:20:39.905016",
+   "eval_finished_at": "2026-12-08T07:22:02.112361",
+   "eval_result": {
+    "team_id": "T0032",
+    "team_name": "이유진(2023***50)",
+    "submission_time": "2026-12-08 07:20:00",
+    "eval_time": "2026-12-08 16:20:39",
+    "test_results": {
+     "P1": {
+      "prob_name": "P1",
+      "obj": 3351.480000000001,
+      "time": 10.785417556762695,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P2": {
+      "prob_name": "P2",
+      "obj": 2217.3399999999997,
+      "time": 8.359216451644897,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P3": {
+      "prob_name": "P3",
+      "obj": 3133.59,
+      "time": 9.918168067932129,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P4": {
+      "prob_name": "P4",
+      "obj": 1231.33,
+      "time": 3.652122735977173,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P5": {
+      "prob_name": "P5",
+      "obj": 1181.0900000000001,
+      "time": 2.918252944946289,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P6": {
+      "prob_name": "P6",
+      "obj": 3127.2999999999993,
+      "time": 9.669847965240479,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P7": {
+      "prob_name": "P7",
+      "obj": 3420.9000000000005,
+      "time": 10.675745248794556,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P8": {
+      "prob_name": "P8",
+      "obj": 1163.45,
+      "time": 2.4005160331726074,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P9": {
+      "prob_name": "P9",
+      "obj": 2824.48,
+      "time": 11.318318128585815,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P10": {
+      "prob_name": "P10",
+      "obj": 2335.6800000000003,
+      "time": 8.578858852386475,
       "status": "ok",
       "status_detail": "",
       "exception": ""
