@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08 05:00:00 UTC",
+ "generated_at": "2026-12-09 02:00:00 UTC",
  "team_id": "T0009",
  "submissions": [
   {
@@ -565,6 +565,101 @@
       "prob_name": "P10",
       "obj": 2440.9299999999994,
       "time": 11.454514503479004,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     }
+    }
+   }
+  },
+  {
+   "submission_id": 260,
+   "submitted_at": "2026-12-09T01:18:40",
+   "eval_status": "done",
+   "eval_started_at": "2026-12-09T01:18:57.219446",
+   "eval_finished_at": "2026-12-09T01:20:55.893732",
+   "eval_result": {
+    "team_id": "T0009",
+    "team_name": "박진우(2022***67)",
+    "submission_time": "2026-12-09 01:18:40",
+    "eval_time": "2026-12-09 10:18:56",
+    "test_results": {
+     "P1": {
+      "prob_name": "P1",
+      "obj": 3498.3099999999986,
+      "time": 14.541143894195557,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P2": {
+      "prob_name": "P2",
+      "obj": 2242.6499999999996,
+      "time": 11.130502939224243,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P3": {
+      "prob_name": "P3",
+      "obj": 3226.6699999999996,
+      "time": 16.027174949645996,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P4": {
+      "prob_name": "P4",
+      "obj": 1230.63,
+      "time": 11.211361408233643,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P5": {
+      "prob_name": "P5",
+      "obj": 1223.7999999999997,
+      "time": 4.497793197631836,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P6": {
+      "prob_name": "P6",
+      "obj": 3081.76,
+      "time": 14.907447099685669,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P7": {
+      "prob_name": "P7",
+      "obj": 3483.3900000000003,
+      "time": 14.46143364906311,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P8": {
+      "prob_name": "P8",
+      "obj": 1223.7699999999998,
+      "time": 3.191777467727661,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P9": {
+      "prob_name": "P9",
+      "obj": 2822.18,
+      "time": 14.246544122695923,
+      "status": "ok",
+      "status_detail": "",
+      "exception": ""
+     },
+     "P10": {
+      "prob_name": "P10",
+      "obj": 2344.19,
+      "time": 10.572534322738647,
       "status": "ok",
       "status_detail": "",
       "exception": ""
